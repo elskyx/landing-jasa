@@ -8,11 +8,11 @@ Demo landing page untuk bisnis jasa, dibuat oleh **Zennn Dev** sebagai contoh ha
 
 ## Isi Demo
 
-- Hero dengan penawaran utama + tombol **Konsultasi Gratis** (WhatsApp)
-- Bagian Layanan, Harga (paket transparan), Portofolio, dan FAQ
+- Hero dengan penawaran utama + tombol **Konsultasi Gratis** (Telegram)
+- Bagian Layanan, Harga (paket transparan), Portofolio (satu demo dan dua konsep desain), dan FAQ
 - Poin kepercayaan: waktu pengerjaan, bisa diedit sendiri, garansi revisi & perbaikan bug
 - Strip layanan berjalan (company profile, toko online, landing promosi, redesain, SEO dasar)
-- Cepat dibuka, enak dibaca di HP, satu file HTML utuh (offline-friendly)
+- Cepat dibuka, enak dibaca di HP, semua aset lokal (offline-friendly)
 
 ## Pesan Website Seperti Ini
 
@@ -22,7 +22,13 @@ Demo landing page untuk bisnis jasa, dibuat oleh **Zennn Dev** sebagai contoh ha
 
 ## Teknologi
 
-Satu file `index.html` (HTML + CSS + JavaScript vanilla, tanpa build step). Buka langsung di browser atau serve folder ini dengan server statis apa pun.
+`index.html` (HTML + CSS + JavaScript, tanpa build step) ditambah folder `assets/`. Buka langsung di browser atau serve folder ini dengan server statis apa pun. Tidak ada permintaan ke server luar saat halaman dibuka.
+
+- Animasi: GSAP (ScrollTrigger, SplitText) dan Lenis di `assets/vendor/`. Halaman tetap lengkap tanpa keduanya.
+- Font di `assets/fonts/`, ikon Lucide tertanam di HTML.
+- Lisensi pihak ketiga: lihat `assets/LISENSI-PIHAK-KETIGA.txt`.
+
+Bagian yang perlu diubah ditandai komentar `GANTI` di `index.html`.
 
 ---
 
