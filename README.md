@@ -8,7 +8,8 @@ Demo landing page untuk bisnis jasa, dibuat oleh **Zennn Dev** sebagai contoh ha
 
 ## Isi Demo
 
-- Hero dengan penawaran utama + tombol **Konsultasi Gratis** (Telegram)
+- Navigasi yang menempel di atas dengan tombol **Konsultasi Gratis** (Telegram)
+- Hero dengan penawaran utama + tombol **Lihat Paket Harga** dan **Lihat Portofolio**
 - Bagian Layanan, Harga (paket transparan), Portofolio (satu demo dan dua konsep desain), dan FAQ
 - Poin kepercayaan: waktu pengerjaan, bisa diedit sendiri, garansi revisi & perbaikan bug
 - Strip layanan berjalan (company profile, toko online, landing promosi, redesain, SEO dasar)

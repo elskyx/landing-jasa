@@ -6,20 +6,25 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <!-- GANTI: judul tab browser dan deskripsi untuk mesin pencari -->
 <title>Nusa Studio — Jasa Pembuatan Website untuk UMKM</title>
-<meta name="description" content="Jasa pembuatan website company profile dan toko online untuk UMKM. Paket jelas, harga transparan, pengerjaan 7–14 hari. Konsultasi gratis via Telegram atau Instagram.">
+<meta name="description" content="Jasa pembuatan website company profile dan toko online untuk UMKM. Paket jelas, harga transparan, pengerjaan 7–14 hari kerja. Konsultasi gratis via Telegram atau Instagram.">
 <meta name="theme-color" content="#fbfaf7">
-<!-- GANTI: alamat website Anda pada empat baris berikut. Teks dan gambar
-     ini yang muncul saat tautan dibagikan di Telegram atau WhatsApp. -->
+<!-- GANTI: alamat website Anda pada tiga baris berikut (canonical,
+     og:url, dan og:image). Judul, deskripsi, dan gambar di bawah ini
+     yang muncul saat tautan dibagikan di Telegram atau WhatsApp.
+     GANTI GAMBAR: assets/og.jpg (1200 x 630 piksel) memuat nama bisnis
+     dan harga termurah, jadi buat ulang bila salah satunya berubah. -->
 <link rel="canonical" href="https://elskyx.github.io/landing-jasa/">
 <meta property="og:url" content="https://elskyx.github.io/landing-jasa/">
 <meta property="og:image" content="https://elskyx.github.io/landing-jasa/assets/og.jpg">
 <meta property="og:title" content="Nusa Studio — Jasa Pembuatan Website untuk UMKM">
-<meta property="og:description" content="Website company profile dan toko online. Paket mulai Rp499 ribu, pengerjaan 7–14 hari.">
+<meta property="og:description" content="Landing page, company profile, dan toko online. Paket mulai Rp499 ribu, pengerjaan 7–14 hari kerja.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="id_ID">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<!-- GANTI GAMBAR: ikon tab browser (favicon.png) dan ikon layar utama HP
+     (apple-touch-icon.png) dengan logo bisnis Anda -->
 <link rel="icon" href="assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
@@ -69,8 +74,11 @@
     interpolate-size:allow-keywords;
   }
   *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav) + 12px);-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent;scrollbar-color:var(--navy) var(--paper-2)}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent;scrollbar-color:var(--navy) var(--paper-2)}
   html.lenis{scroll-behavior:auto;height:auto}
+  /* Jarak dari navigasi yang menempel. Dipasang pada tujuan, bukan sebagai
+     scroll-padding di html, supaya Tab di dalam navigasi tidak menggulir halaman. */
+  section[id],main :is(a,button,summary),footer a{scroll-margin-top:calc(var(--nav) + 12px)}
   body{font-family:var(--teks);font-size:1rem;line-height:1.65;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:clip}
   ::selection{background:var(--accent);color:#fff}
   h1,h2,h3{font-family:var(--judul);font-weight:600;line-height:1.2;color:var(--navy);text-wrap:balance}
@@ -151,7 +159,7 @@
   .marquee{position:relative;display:flex;align-items:center;background:var(--navy);color:#fff}
   .marquee-jendela{flex:1;overflow:hidden;padding-block:15px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
   .marquee-track{display:flex;width:max-content;animation:marquee 48s linear infinite}
-  .marquee-group{display:flex;align-items:center}
+  .marquee-group{display:flex;flex-shrink:0;align-items:center;justify-content:space-around;min-width:100vw}
   .marquee-group span{font:500 .97rem/1.4 var(--judul);padding-inline:26px;white-space:nowrap}
   .marquee-group i{width:5px;height:5px;border-radius:50%;background:var(--accent-soft)}
   .marquee-henti{flex:none;display:grid;place-items:center;width:44px;height:44px;margin-right:8px;border:0;background:none;color:var(--redup);cursor:pointer}
@@ -209,7 +217,7 @@
   #portofolio h2,#portofolio h3{color:#fff}
   #portofolio .kepala-seksi p{color:var(--redup)}
   /* Nama studio raksasa, sangat redup, di dasar seksi */
-  .wordmark-navy{position:absolute;inset:auto 0 -.2em;text-align:center;font:600 clamp(5rem,16.4vw,17rem)/1 var(--judul);letter-spacing:-.05em;white-space:nowrap;color:rgba(255,255,255,.05);pointer-events:none}
+  .wordmark-navy{position:absolute;inset:auto 0 -.2em;text-align:center;font:600 min(16.4vw,17rem)/1 var(--judul);letter-spacing:-.05em;white-space:nowrap;color:rgba(255,255,255,.05);pointer-events:none}
   .wordmark-navy::before{content:attr(data-nama)}
   .porto-grid{display:grid;grid-template-columns:1.62fr 1fr;grid-template-rows:auto auto;gap:40px 32px}
   .porto-besar{grid-row:span 2;display:flex;flex-direction:column}
@@ -281,6 +289,7 @@
   @media (max-width:1020px){
     .hero-grid{grid-template-columns:minmax(0,1fr);gap:48px;min-height:0;padding-block:48px 72px}
     .hero-visual{max-width:680px}
+    .mock-float{left:0}
     .layanan{grid-template-columns:1fr 1fr}
     .layanan h3{grid-column:1/-1}
     .harga-grid{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:none;gap:16px;border:0;background:none;max-width:560px;margin-inline:auto}
@@ -327,7 +336,7 @@
     .mock{transform:rotateY(-8deg) rotateX(3deg)}
     .mock-bar{padding:8px 12px}
     .mock-bar i{width:8px;height:8px}
-    .mock-float{left:0;padding:11px 16px;font-size:.82rem}
+    .mock-float{padding:11px 16px;font-size:.82rem}
     .mock-float strong{font-size:1.18rem}
     .mock-hp{right:0;border-radius:18px;padding:4px}
     .mock-hp img{border-radius:14px}
@@ -360,6 +369,28 @@
     *,*::before,*::after{transition-property:color,background-color,border-color!important}
     .faq-item::details-content{transition:none}
   }
+  @media (max-width:860px){
+    .nav-links{max-height:calc(100dvh - var(--nav));overflow-y:auto}
+  }
+  @media (max-width:600px){
+    .btn{white-space:normal;text-align:center;line-height:1.25}
+    .nav-aksi .btn{white-space:nowrap}
+    .brand{min-width:0}
+  }
+  @media (forced-colors:active){
+    .nav-toggle span{height:0;border-top:2px solid}
+  }
+  /* Pengaman: layar pembuka selalu hilang setelah 4 detik, juga bila skrip gagal */
+  .memuat .loader{animation:lewat 0s 4s forwards}
+  @keyframes lewat{to{visibility:hidden}}
+  /* Tanpa JavaScript: menu HP tampil langsung, tombol yang tidak berfungsi disembunyikan */
+  html:not(.js) :is(.nav-toggle,.marquee-henti){display:none}
+  html:not(.js) .kepala{position:static}
+  @media (max-width:860px){
+    html:not(.js) .nav{height:auto;flex-wrap:wrap;padding-block:12px}
+    html:not(.js) .nav-links{display:flex;position:static;order:3;width:100%;flex-flow:row wrap;padding:0;box-shadow:none;gap:0 16px}
+    html:not(.js) .nav-links a{font-size:1rem;padding:8px 0;border:0}
+  }
 </style>
 </head>
 <body>
@@ -379,9 +410,11 @@
 
 <!-- ============================================================
      LAYAR PEMBUKA
-     Angkanya mengikuti proses muat font dan gambar utama, paling lama
-     1,4 detik, dan hanya tampil sekali per kunjungan.
-     GANTI: inisial dan nama bisnis. Untuk mematikannya, hapus blok ini.
+     Angkanya mengikuti proses muat font dan gambar utama, paling cepat
+     0,7 detik dan paling lama 1,4 detik, lalu layar terangkat. Totalnya
+     sekitar 1,5 sampai 2,5 detik, dan hanya tampil sekali per kunjungan.
+     GANTI: inisial dan nama bisnis. Untuk mematikannya, hapus blok
+     <div class="loader"> di bawah ini. Skripnya tidak perlu diubah.
      ============================================================ -->
 <div class="loader" id="loader" role="status" aria-label="Memuat Nusa Studio">
   <div class="brand" aria-hidden="true">
@@ -456,7 +489,7 @@
       </div>
       <!-- GANTI: tiga keunggulan utama jasa Anda -->
       <ul class="hero-points cek">
-        <li><strong>Pengerjaan 7–14 hari</strong> sejak materi diterima lengkap.</li>
+        <li><strong>Pengerjaan 7–14 hari kerja</strong> sejak materi diterima lengkap.</li>
         <li><strong>Bisa diedit sendiri</strong>, ada panduan dan sesi tanya jawab setelah serah terima.</li>
         <li><strong>Garansi revisi</strong> sesuai paket, plus perbaikan bug 30 hari.</li>
       </ul>
@@ -546,8 +579,11 @@
 <!-- ============================================================
      HARGA / PAKET
      GANTI: nama paket, harga, dan daftar isi tiap paket.
-     Paket tengah memakai class "paket unggulan" agar tampil
-     menonjol. Pindahkan class itu bila paket andalan Anda berbeda.
+     Paket tengah memakai class "paket unggulan gelap" agar tampil
+     menonjol. Bila paket andalan Anda berbeda, pindahkan class
+     "unggulan" dan "gelap" sekaligus, beserta label "Rekomendasi".
+     Tombol paket andalan memakai "btn btn-utama", paket lainnya
+     "btn btn-garis".
      Tombol paket membuka Telegram dengan pesan berisi nama paket:
      ubah teks setelah "?text=" bila nama atau harga berubah
      (spasi ditulis %20, koma %2C).
@@ -647,9 +683,10 @@
       </article>
     </div>
     <!-- Strip statistik: angka-angkanya fakta dari halaman ini
-         (waktu pengerjaan, isi paket unggulan, garansi, skema DP) -->
+         (waktu pengerjaan, isi paket unggulan, garansi, skema DP).
+         GANTI: samakan dengan paket dan kebijakan jasa Anda. -->
     <div class="stats-strip">
-      <div class="stat"><strong>7–14</strong><span>hari pengerjaan sejak materi lengkap</span></div>
+      <div class="stat"><strong>7–14</strong><span>hari kerja sejak materi diterima lengkap</span></div>
       <div class="stat"><strong>6</strong><span>halaman pada paket Company Profile</span></div>
       <div class="stat"><strong>30</strong><span>hari garansi perbaikan bug</span></div>
       <div class="stat"><strong>50%</strong><span>DP untuk memulai pengerjaan</span></div>
@@ -679,6 +716,7 @@
     <div class="faq-kiri">
       <h2 id="judul-faq">Yang sering ditanyakan</h2>
       <p>Belum terjawab? Tanyakan langsung, tanpa kewajiban memesan.</p>
+      <!-- GANTI: tautan Telegram dan teks pesan setelah "?text=" -->
       <a class="btn btn-garis" href="https://t.me/elskyyyx?text=Halo%2C%20saya%20mau%20tanya%20soal%20pembuatan%20website." target="_blank" rel="noopener"><svg class="ikon" aria-hidden="true"><use href="#i-kirim"/></svg>Tanya via Telegram</a>
     </div>
     <div>
@@ -768,14 +806,23 @@
   var $ = function (s) { return document.querySelector(s); };
 
   /* ---------- Layar pembuka ---------- */
+  var adaLoader = !!$('#loader');
   var pembukaSelesai = new Promise(function (selesai) {
     var loader = $('#loader');
-    if (!akar.classList.contains('memuat')) { loader.remove(); selesai(false); return; }
+    var pertama = akar.classList.contains('memuat');
+    // Tanpa layar pembuka (blok dihapus atau sudah pernah tampil).
+    if (!loader || !pertama) {
+      akar.classList.remove('memuat');
+      if (loader) loader.remove();
+      if (pertama) try { sessionStorage.setItem('pembuka-ns', '1'); } catch (e) {}
+      selesai(pertama); return;
+    }
     var angka = $('#loaderPct'), MIN = 700, MAKS = 1400;
     var mulai = performance.now(), nyata = 0, tampil = 0, usai = false;
     var tambah = function (n) { return function () { nyata += n; }; };
     document.fonts.ready.then(tambah(.4), tambah(.4));
-    $('.mock-layar img').decode().then(tambah(.6), tambah(.6));
+    var foto = $('.mock-layar img');
+    (foto && foto.decode ? foto.decode() : Promise.resolve()).then(tambah(.6), tambah(.6));
     function tulis(n) { angka.textContent = n; angka.nextElementSibling.style.setProperty('--lebar-angka', angka.offsetWidth + 'px'); }
     function tutup() {
       if (usai) return; usai = true;
@@ -806,7 +853,15 @@
     navToggle.setAttribute('aria-label', buka ? 'Tutup menu navigasi' : 'Buka menu navigasi');
   }
   function aturKepala() { kepala.classList.toggle('atas', scrollY < 24); }
-  navToggle.addEventListener('click', function () { aturNav(!kepala.classList.contains('terbuka')); });
+  navToggle.addEventListener('click', function () {
+    var buka = !kepala.classList.contains('terbuka');
+    aturNav(buka);
+    if (buka) navLinks.querySelector('a').focus({ preventScroll: true });
+  });
+  /* Fokus keyboard keluar dari header: tutup menu supaya konten tidak tertutup */
+  kepala.addEventListener('focusout', function (e) {
+    if (e.relatedTarget && !kepala.contains(e.relatedTarget)) aturNav(false);
+  });
   navLinks.addEventListener('click', function (e) { if (e.target.tagName === 'A') aturNav(false); });
   document.addEventListener('click', function (e) { if (!kepala.contains(e.target)) aturNav(false); });
   document.addEventListener('keydown', function (e) {
@@ -817,7 +872,7 @@
   aturKepala();
 
   /* ---------- Strip berjalan: tombol jeda ---------- */
-  $('#marqueeHenti').addEventListener('click', function () {
+  if ($('#marqueeHenti')) $('#marqueeHenti').addEventListener('click', function () {
     var henti = $('#marquee').classList.toggle('henti');
     this.setAttribute('aria-label', henti ? 'Jalankan teks berjalan' : 'Hentikan teks berjalan');
   });
@@ -854,7 +909,7 @@
 
     // Judul hero naik per baris, lalu mockup masuk saat layar pembuka terangkat.
     pembukaSelesai.then(function (tampil) {
-      if (!tampil || !window.SplitText) return;
+      if (!tampil || !window.SplitText || (adaLoader && !$('#loader'))) return; // GSAP terlambat: jangan animasikan ulang teks yang sudah terbaca
       var bagi = SplitText.create('.hero h1', { type: 'lines', mask: 'lines', linesClass: 'baris-h1' });
       gsap.timeline({ delay: .3, defaults: { ease: 'expo.out' }, onComplete: function () { bagi.revert(); } })
         .from(bagi.lines, { yPercent: 115, duration: 1.1, stagger: .08 }, .1)
