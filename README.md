@@ -1,36 +1,39 @@
-# Nusa Studio — Demo Landing Page Jasa Pembuatan Website
+# Nusa Studio — Service Landing Page Demo
 
-Demo landing page untuk bisnis jasa, dibuat oleh **Zennn Dev** sebagai contoh hasil Paket Landing Page Profesional.
+A landing page demo for a service business, built by **Zennn Dev** as an example of the Professional Landing Page package.
 
-## Demo Live
+**Live demo:** https://elskyx.github.io/landing-jasa/
 
-**https://elskyx.github.io/landing-jasa/**
+## What's in the demo
 
-## Isi Demo
+- Sticky navigation with a free-consultation CTA (Telegram)
+- Hero with the main offer, pricing and portfolio CTAs
+- Services, transparent pricing packages, portfolio (one demo, two design concepts), and FAQ
+- Trust points: turnaround, self-editable content, revision and bug-fix guarantee
+- Scrolling services strip (company profile, online store, promo landing, redesign, basic SEO)
+- Fast to open, readable on phones, all assets local (offline-friendly)
 
-- Navigasi yang menempel di atas dengan tombol **Konsultasi Gratis** (Telegram)
-- Hero dengan penawaran utama + tombol **Lihat Paket Harga** dan **Lihat Portofolio**
-- Bagian Layanan, Harga (paket transparan), Portofolio (satu demo dan dua konsep desain), dan FAQ
-- Poin kepercayaan: waktu pengerjaan, bisa diedit sendiri, garansi revisi & perbaikan bug
-- Strip layanan berjalan (company profile, toko online, landing promosi, redesain, SEO dasar)
-- Cepat dibuka, enak dibaca di HP, semua aset lokal (offline-friendly)
-
-## Pesan Website Seperti Ini
+## Order a website like this
 
 - Lynk.id: https://lynk.id/elskyx
 - SociaBuzz: https://sociabuzz.com/zennndev/shop
-- Paket jasa mulai **Rp499 ribu** (Landing Page) — detail paket ada di kedua toko di atas.
+- Service packages start at **Rp499k** (Landing Page) — full package details in both shops above.
+- Contact: Telegram [@elskyyyx](https://t.me/elskyyyx) · Instagram [@zennndev.id](https://instagram.com/zennndev.id)
 
-## Teknologi
+## Tech
 
-`index.html` (HTML + CSS + JavaScript, tanpa build step) ditambah folder `assets/`. Buka langsung di browser atau serve folder ini dengan server statis apa pun. Tidak ada permintaan ke server luar saat halaman dibuka.
+`index.html` (HTML + CSS + JavaScript, no build step) plus an `assets/` folder. Open it directly in a browser or serve the folder with any static server. The page makes no requests to outside servers when opened.
 
-- Animasi: GSAP (ScrollTrigger, SplitText) dan Lenis di `assets/vendor/`. Halaman tetap lengkap tanpa keduanya.
-- Font di `assets/fonts/`, ikon Lucide tertanam di HTML.
-- Lisensi pihak ketiga: lihat `assets/LISENSI-PIHAK-KETIGA.txt`.
+- Animation: GSAP (ScrollTrigger, SplitText) and Lenis in `assets/vendor/`. The page stays complete without them.
+- Fonts in `assets/fonts/`, Lucide icons embedded in the HTML.
+- Third-party licences: see `assets/LISENSI-PIHAK-KETIGA.txt`.
 
-Bagian yang perlu diubah ditandai komentar `GANTI` di `index.html`.
+Parts to change are marked with `GANTI` comments in `index.html`.
+
+## Notes
+
+Sample business name, packages, and portfolio entries are demo content. Replace them with real business data before use.
 
 ---
 
-© 2026 Zennn Dev — Halaman ini adalah demo dari template komersial. Desain & kode tidak untuk diperjualbelikan kembali di luar lisensi pembelian template.
+© 2026 Zennn Dev — This page is a demo of a commercial template. Design and code are not for resale outside the template purchase licence.
