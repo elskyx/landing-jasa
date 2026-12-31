@@ -37,3 +37,8 @@ Sample business name, packages, and portfolio entries are demo content. Replace 
 ---
 
 © 2026 Zennn Dev — This page is a demo of a commercial template. Design and code are not for resale outside the template purchase licence.
+
+## Forking & Use Permission
+
+Forking, copying, redistributing, or reusing this project requires prior written permission from Rizky Dwi Putra Piliang (elskyx / Zennn Dev). Contact: Telegram @elskyyyx or Instagram @zennndev.id.
+
